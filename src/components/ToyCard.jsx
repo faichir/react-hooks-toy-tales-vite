@@ -12,7 +12,7 @@ function ToyCard({toy, onDeleteToy, onUpdateToy}) {
         .then((updatedToy) => onUpdateToy(updatedToy));
     }
       function handleDeleteClick() {
-        fetch(`http://localhost:3001/toys/${toy.id}`, {
+        fetch(`http://localhost:6001/toys/${toy.id}`, {
           method: "DELETE",
         })
           .then((response) => response.json())
